@@ -1,0 +1,36 @@
+{
+  "ha_hosts": [
+    "homeassistant.local"
+  ],
+  "ha_port": 80,
+  "token_path": "~/.config/homepod-panel/token",
+  "data_dir": "",
+  "climates": [
+    {
+      "entity": "climate.downstairs",
+      "label": "Downstairs"
+    },
+    {
+      "entity": "climate.upstairs",
+      "label": "Upstairs"
+    }
+  ],
+  "fans": [
+    {
+      "entity": "fan.living_room_ceiling_fan",
+      "label": "Living Room"
+    },
+    {
+      "entity": "fan.bedroom_ceiling_fan",
+      "label": "Bedroom"
+    }
+  ],
+  "garage_door": "cover.garage_door",
+  "garage_light": "light.garage_light",
+  "weather": "weather.home",
+  "map_contact": "you@example.com",
+  "idle_mode": "eyes",
+  "idle_secs": 30,
+  "photo_fill": false,
+  "demo": false
+}

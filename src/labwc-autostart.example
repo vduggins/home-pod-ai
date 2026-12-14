@@ -1,0 +1,7 @@
+# Home Pod kiosk autostart: save as ~/.config/labwc/autostart on the Pi.
+# (It replaces /etc/xdg/labwc/autostart, which would also start the normal desktop panel + desktop icons.
+#  To get the normal desktop back, delete this file.)
+/usr/bin/kanshi &
+/usr/bin/lxsession-xdg-autostart &
+# Change the path to wherever you cloned the repo. lwrespawn restarts the panel if it ever exits.
+/usr/bin/lwrespawn "$HOME/home-pod-ai/src/run.sh" &
