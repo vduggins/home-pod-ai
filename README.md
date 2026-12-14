@@ -4,7 +4,9 @@
 
 The panel is a single native GTK3 + cairo app (no browser, no Lovelace) that talks to Home Assistant's REST API, so it runs happily on a $15 Pi Zero 2 W.
 
-![Eyes animation](docs/eyes.gif)
+[![The real Home Pod showing the Grok-style eyes](docs/eyes-filmed.gif)](docs/eyes-filmed.mp4)
+
+*Filmed on the real device. Tap the GIF for the [full-quality video](docs/eyes-filmed.mp4) (no audio).*
 
 <p align="center">
   <img src="hardware/previews/preview-side-v3.png" width="360" alt="3D model of the sphere case, tilted 35 degrees">
@@ -29,7 +31,7 @@ The panel is a single native GTK3 + cairo app (no browser, no Lovelace) that tal
 
 Swipe left/right to change screens. After `idle_secs` (default 30 s) the panel falls asleep into the eyes; **tap once** and they look at your finger (and follow it if you drag), **double-tap** to wake the panel. After ~3.5 s the eyes go back to wandering by themselves.
 
-A 20-second clip of the eyes (wandering plus three taps): [docs/eyes.mp4](docs/eyes.mp4). It was grabbed from the Pi with `grim` at only ~5 fps and frame-blended up to 30 fps, so it is softer than the real thing, which runs at about 15 fps.
+The animation at the top of this page was filmed on the real Home Pod. For a pixel-exact screen capture of the eyes (wandering plus three taps) there is also [docs/eyes.mp4](docs/eyes.mp4) with a [GIF](docs/eyes.gif); that capture was grabbed from the Pi at only ~5 fps and frame-blended, so it looks softer than the panel does.
 
 All screenshots were taken on the real Pi in **demo mode** (see below): the people, places, temperatures and the photo are made up.
 
